@@ -1,0 +1,22 @@
+# Sorties locales de l'outil
+*.csv
+*.html
+
+# Resultats de tests et d'analyse
+TestResults/
+*.Tests.xml
+PSScriptAnalyzerResults.*
+
+# Modules restaures localement
+**/Modules/
+*.nupkg
+
+# Fichiers temporaires d'editeur
+*.tmp
+*~
+.vs/
+.vscode/
+
+# Systeme
+Thumbs.db
+.DS_Store
